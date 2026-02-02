@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "targets": [
+      "qr_vault_main_function"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "slate": [
+    {
+      "name": "client",
+      "source": "/Users/brianrono/Development/MEA Solutions /Implementations /QR-Vault-Main/client"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+	"name": "qr_vault_main_function",
+	"version": "1.0.0",
+	"main": "index.js",
+	"author": "kipngeno.rono+1@zohotest.com",
+	"dependencies": {
+		"zcatalyst-sdk-node": "latest"
+	}
+}

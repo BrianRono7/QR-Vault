@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "52687000000037210",
+      "name": "QR-Vault-Main",
+      "domain": {
+        "id": "10117691738",
+        "name": "qr-vault-main-911166769.development"
+      },
+      "timezone": "Africa/Nairobi",
+      "env": [
+        {
+          "idx": 1,
+          "id": "911166769",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
